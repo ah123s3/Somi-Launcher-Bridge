@@ -1,0 +1,10 @@
+{
+  "Product": "Bridge",
+  "Channel": "main",
+  "Version": "1.2.0.0",
+  "Tag": "v1.2.0.0",
+  "Sha256": "03A33D6D7999F85ED649440F02FD4839D0C41DC85C89D149B9D2D8B76ED69F16",
+  "RequiredBridgeVersion": "",
+  "Notes": "",
+  "Signature": "0m7JKuRlS/TCUHuQd51VihxJlZE+iDQ83q+SBCsAJkYbX+xFuMlQkn300lGvgaECfCoJbxwXLwpemoXSI/EDJg=="
+}
